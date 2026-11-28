@@ -1,0 +1,12 @@
+{
+  "name": "nitrorush",
+  "version": "1.0.0",
+  "description": "NitroRush - Endless Highway Car Racer",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  },
+  "keywords": ["game", "racing", "car", "canvas"],
+  "license": "MIT"
+}
